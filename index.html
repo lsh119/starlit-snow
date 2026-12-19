@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05091c"><meta name="robots" content="noindex,nofollow">
+<title>给你，下一场星光雪</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffe3ac' d='M16 0L19 13L32 16L19 19L16 32L13 19L0 16L13 13Z'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-DMQc3Ed4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D6vntyxx.css">
+</head><body>
+<div id="stage"><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas>
+<main>
+<header class="chrome">
+  <button id="replay" aria-label="重播动画" title="重播动画"><i data-icon="snow"></i><span>2026 <b>·</b> 12 <b>·</b> 25</span></button>
+  <div><button id="orient" aria-label="切换横竖屏" title="切换横竖屏" hidden><i data-icon="rotate"></i></button><button id="audio" aria-label="音乐" title="音乐" aria-pressed="false"><i data-icon="music"></i></button>
+  <button id="cam" aria-pressed="false"><i data-icon="hand"></i><span>开启手势</span></button>
+  <button id="clean" aria-label="净屏" title="净屏"><i data-icon="clean"></i></button></div>
+</header>
+<section id="intro"><div class="orn"></div>有一棵圣诞树<br>想赶在圣诞节之前，送给你。<div class="orn"></div></section>
+<section id="copy">
+  <div class="orn"></div><h1>Merry<br><span>Christmas</span></h1>
+  <h2>给你，下一场星光雪</h2>
+  <button id="light"><i data-icon="spark"></i><span>最亮的那颗星，留给你来点</span></button>
+</section>
+<button id="tip" aria-label="点亮树顶星星"></button>
+<section id="letter">
+  <div class="orn"></div><h2>那天你说下雪了。<br>今天，换我给你下一场。</h2>
+  <p>圣诞快乐呀。<br>愿你想吃的都能吃到，<br>想去的地方都能去，<br>随手一拍，都是很好看的照片。</p>
+  <em>Merry Christmas · 2026</em>
+  <div class="actions"><button id="photo"><i data-icon="photo"></i>星光相框</button><button id="save"><i data-icon="save"></i>保存贺卡</button></div>
+</section>
+<button id="frame" hidden aria-label="星光相框"><canvas width="640" height="640" id="portrait"></canvas><span>＋</span></button>
+<div id="hint" role="status"></div>
+<div id="tracking" hidden><video muted playsinline autoplay></video><div><span id="sign">把手放进画面</span><progress max="1" value="0"></progress></div><button id="stop" aria-label="关闭手势">×</button></div>
+<footer class="chrome">
+  <button id="skip">跳过动画 <i data-icon="skip"></i></button>
+  <nav aria-label="粒子形态">
+  <button data-shape="0" aria-pressed="true"><i data-icon="tree"></i>圣诞树</button>
+  <button data-shape="1" aria-pressed="false"><i data-icon="galaxy"></i>星河</button>
+  <button data-shape="2" aria-pressed="false"><i data-icon="star"></i>星星</button>
+  </nav>
+</footer>
+<button id="restore" aria-label="显示操作"><i data-icon="clean"></i></button>
+</main></div>
+<dialog id="sheet">
+<button id="close" aria-label="关闭">×</button>
+<div id="picker">
+<div class="orn"></div>
+<h2>上次你说，怎么没看见照片。<br>这次，给你留好了位置。</h2>
+<canvas id="crop" width="640" height="640" hidden></canvas>
+<input id="scale" type="range" min="1" max="3" step=".01" value="1" aria-label="照片缩放" hidden>
+<p id="notice">照片只留在这台设备，刷新后清除。</p>
+<input id="file" type="file" accept="image/*" hidden>
+<div class="actions"><button id="choose">选择照片</button><button id="apply" hidden>挂到树上</button><button id="remove" hidden>移除照片</button></div>
+</div>
+<div id="postcard" hidden><img alt="星光雪圣诞贺卡"><p>可长按图片保存</p><a download="星光雪.png">下载高清贺卡</a></div>
+</dialog></body></html>
