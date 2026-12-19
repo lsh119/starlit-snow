@@ -1,0 +1,26 @@
+{
+  "name": "给你，下一场星光雪",
+  "short_name": "星光雪",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./?v=6",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "theme_color": "#05091c",
+  "background_color": "#05091c",
+  "icons": [
+    {
+      "src": "snow-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "snow-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
