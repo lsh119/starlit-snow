@@ -3,7 +3,7 @@
   "short_name": "星光雪",
   "lang": "zh-CN",
   "id": "./",
-  "start_url": "./?v=7",
+  "start_url": "./?v=8",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
